@@ -1,0 +1,73 @@
+:root {
+  --color-orange: #ff571c;
+  --color-orange-glow: rgba(255, 87, 28, 0.35);
+  --color-bg: #131313;
+  --color-surface: #1f1f1f;
+  --color-text: #e2e2e2;
+  --color-text-secondary: #c6c6c7;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Hanken Grotesk', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  overflow-x: hidden;
+}
+
+/* Custom selection highlight */
+::selection {
+  background-color: var(--color-orange);
+  color: #000000;
+}
+
+/* Hard Shadows and Glow Classes (for elements that need them beyond Tailwind) */
+.hard-shadow-primary {
+  box-shadow: 4px 4px 0px rgba(255, 87, 28, 0.4);
+}
+
+.hard-shadow-white {
+  box-shadow: 4px 4px 0px rgba(255, 255, 255, 0.2);
+}
+
+.text-glow {
+  text-shadow: 0 0 15px rgba(255, 87, 28, 0.3);
+}
+
+/* Custom Scrollbar Styles for cross-browser support */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #131313;
+}
+::-webkit-scrollbar-thumb {
+  background: #ff571c;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff7847;
+}
+
+/* Scroll Reveal Helper Classes */
+.reveal-element {
+  transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes floatImage {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: floatImage 4s ease-in-out infinite;
+}
+
+
